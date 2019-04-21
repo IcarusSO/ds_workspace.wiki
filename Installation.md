@@ -24,7 +24,7 @@ sudo apt-get -y install docker-ce
 ## 2. Clone datalab github repository
 for macOS:
 ```
-git lfs clone https://github.com/michaelchanwahyan/datalab.git
+git lfs clone https://github.com/IcarusSO/ds_workspace.git
 ```
 for Linux:
 ```
@@ -33,15 +33,15 @@ sudo apt-get install git-lfs
 ```
 
 ```
-git clone https://github.com/michaelchanwahyan/datalab.git
-cd datalab
+git clone https://github.com/IcarusSO/ds_workspace.git
+cd ds_workspace
 git lfs pull
 ```
 
 ## 3. Build the image
 To build the docker image, it may take more than 20 minutes. But after it, all the essential components will be installed.
 ```
-cd datalab
+cd ds_workspace
 sudo bash buildimg.sh
 ```
 The docker image should be installed and you can check by 
